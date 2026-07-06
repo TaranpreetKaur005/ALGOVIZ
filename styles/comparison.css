@@ -1,0 +1,239 @@
+/* ===== COMPARISON DASHBOARD STYLES ===== */
+
+.comp-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.comp-dashboard-header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.comp-dashboard-title { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+.comp-dashboard-sub { font-size: 13px; color: var(--text2); }
+
+/* ---- SUMMARY CARDS ---- */
+.comp-summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+}
+.comp-summary-card {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 18px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.comp-summary-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+}
+.comp-summary-card:hover { border-color: var(--border2); transform: translateY(-2px); }
+.comp-summary-card .algo-name {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.comp-summary-card .metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.comp-summary-card .metric-row:last-child { border-bottom: none; }
+.comp-summary-card .metric-label { font-size: 11px; color: var(--text3); }
+.comp-summary-card .metric-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--text);
+  font-weight: 600;
+}
+.comp-summary-card .metric-value.best { color: var(--green); }
+.comp-summary-card .metric-value.worst { color: var(--red); }
+
+/* Winner badge */
+.winner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: rgba(52,217,99,0.12);
+  color: var(--green);
+  border: 1px solid rgba(52,217,99,0.25);
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* ---- BAR CHARTS ---- */
+.comp-bar-chart {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+}
+.comp-bar-chart-title {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.comp-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+.comp-bar-label {
+  font-size: 12px;
+  color: var(--text2);
+  min-width: 130px;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.comp-bar-track {
+  flex: 1;
+  height: 28px;
+  background: var(--bg4);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.comp-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.9);
+  font-family: 'JetBrains Mono', monospace;
+  transition: width 0.7s cubic-bezier(0.4,0,0.2,1);
+  min-width: 52px;
+  white-space: nowrap;
+}
+
+/* ---- OUTPUT SECTION ---- */
+.comp-output-section {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+.comp-output-title {
+  padding: 14px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border);
+}
+.comp-output-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+.comp-output-item {
+  padding: 16px 20px;
+  border-right: 1px solid var(--border);
+}
+.comp-output-item:last-child { border-right: none; }
+.comp-output-algo { font-size: 12px; font-weight: 700; margin-bottom: 6px; }
+.comp-output-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--green);
+  word-break: break-all;
+  line-height: 1.7;
+}
+
+/* ---- COMPLEXITY TABLE ---- */
+.comp-table-wrap {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+.comp-table-title {
+  padding: 14px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.comp-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.comp-table th {
+  background: var(--bg4);
+  padding: 11px 14px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text2);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+.comp-table th:first-child { color: var(--text3); font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+.comp-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text2);
+  font-family: 'JetBrains Mono', monospace;
+}
+.comp-table td:first-child {
+  font-family: 'Inter', sans-serif;
+  color: var(--text3);
+  font-size: 11px;
+  font-weight: 600;
+}
+.comp-table tr:last-child td { border-bottom: none; }
+.comp-table tr:hover td { background: rgba(255,255,255,0.02); }
+.comp-table .cell-best { color: var(--green); font-weight: 700; }
+.comp-table .cell-worst { color: var(--red); font-weight: 600; }
+.comp-table .cell-mid { color: var(--orange); font-weight: 600; }
+
+/* ---- VISUAL CHART ---- */
+.comp-chart-section {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+}
+.comp-chart-title { font-size: 13px; font-weight: 700; margin-bottom: 16px; }
+#comp-chart-canvas { width: 100%; max-height: 220px; }
+
+/* ---- COLOR LEGEND ---- */
+.color-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 8px 0;
+}
+.legend-item { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--text2); }
+.legend-dot { width: 10px; height: 10px; border-radius: 3px; }
+
+/* ---- DIFF BADGE ---- */
+.comp-diff-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-left: 4px;
+}
+.comp-diff-better { background: rgba(52,217,99,0.12); color: var(--green); }
+.comp-diff-worse { background: rgba(255,90,90,0.12); color: var(--red); }
