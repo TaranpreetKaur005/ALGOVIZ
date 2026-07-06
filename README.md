@@ -48,7 +48,6 @@ The project is designed to make learning algorithms intuitive, engaging, and eas
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap (if used)
 
 ---
 
@@ -71,7 +70,7 @@ AlgoViz/
 └── README.md
 ```
 
-*(Modify according to your folder structure.)*
+
 
 ---
 
@@ -89,11 +88,6 @@ git clone https://github.com/TaranpreetKaur005/ALGOVIZ.git
 cd ALGOVIZ
 ```
 
-3. Open `index.html` in your browser
-
-or
-
-Use **Live Server** in VS Code for the best experience.
 
 ---
 
@@ -146,14 +140,6 @@ Through this project, we learned:
 - UI/UX design principles
 
 ---
-
-## 👩‍💻 Team
-
-**Mini Project – Design and Analysis of Algorithms**
-
-Developed by:
-
-- Taranpreet Kaur
 
 ---
 
