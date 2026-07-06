@@ -31,15 +31,14 @@ The project is designed to make learning algorithms intuitive, engaging, and eas
 - Linear Search
 - Binary Search
 
-### Graph Algorithms *(Optional)*
+### Graph Algorithms 
 - Breadth First Search (BFS)
 - Depth First Search (DFS)
 - Dijkstra's Algorithm
 
-### Path Finding *(Optional)*
+### Path Finding 
 - A* Search Algorithm
 
-> *(Include only the algorithms that are actually implemented in your project.)*
 
 ---
 
@@ -100,11 +99,6 @@ cd ALGOVIZ
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of your project here.
-
-Example:
 
 ```
 Home Page
